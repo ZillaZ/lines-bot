@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "express": "^5.1.0",
+    "ioredis": "^5.7.0",
+    "puppeteer": "^24.17.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "tiktok-live-connector": "^2.0.7-beta1"
+  }
+}

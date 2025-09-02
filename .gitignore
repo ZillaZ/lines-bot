@@ -1,0 +1,6 @@
+.env
+node_modules
+tiktok-cookies.json
+package-lock.json
+bin
+*.png
